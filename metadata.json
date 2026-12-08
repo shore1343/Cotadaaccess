@@ -1,0 +1,6 @@
+{
+  "name": "CotadaAccess",
+  "description": "Controle de acesso e gestão de salas do Centro de Engenharias da UFPel (Prédio Cotada).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
